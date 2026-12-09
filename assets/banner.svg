@@ -6,185 +6,184 @@
       <stop offset="50%" style="stop-color:#161b22;stop-opacity:1" />
       <stop offset="100%" style="stop-color:#0d1117;stop-opacity:1" />
     </linearGradient>
-    
+
     <!-- Gradient for title text -->
     <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1" />
       <stop offset="50%" style="stop-color:#a371f7;stop-opacity:1" />
       <stop offset="100%" style="stop-color:#f78166;stop-opacity:1" />
     </linearGradient>
-    
+
     <!-- Gradient for subtitle -->
     <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" style="stop-color:#8b949e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#c9d1d9;stop-opacity:1" />
       <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:1" />
     </linearGradient>
-    
+
     <!-- Animated gradient for flowing line -->
     <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0" />
       <stop offset="50%" style="stop-color:#58a6ff;stop-opacity:1" />
       <stop offset="100%" style="stop-color:#a371f7;stop-opacity:0" />
     </linearGradient>
-    
+
     <!-- Pulsing glow filter -->
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feGaussianBlur stdDeviation="3.5" result="coloredBlur" />
       <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
+        <feMergeNode in="coloredBlur" />
+        <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
-    
-    <!-- Particle animation -->
+
+    <!-- Particle gradient -->
     <radialGradient id="particleGradient" cx="50%" cy="50%" r="50%">
       <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1" />
       <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0" />
     </radialGradient>
+
+    <!-- Subtle grid pattern -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262d" stroke-width="0.6" opacity="0.35" />
+    </pattern>
   </defs>
-  
+
   <!-- Background -->
-  <rect width="1200" height="300" fill="url(#bgGradient)"/>
-  
-  <!-- Subtle grid pattern -->
-  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262d" stroke-width="0.5" opacity="0.3"/>
-  </pattern>
-  <rect width="1200" height="300" fill="url(#grid)"/>
-  
-  <!-- Animated flowing wave line (background element) -->
-  <path d="M 0 200 Q 300 150 600 200 T 1200 200" 
-        fill="none" stroke="url(#flowGradient)" stroke-width="2" opacity="0.4">
-    <animate attributeName="d" 
-             values="M 0 200 Q 300 150 600 200 T 1200 200;
-                     M 0 200 Q 300 220 600 200 T 1200 200;
-                     M 0 200 Q 300 150 600 200 T 1200 200"
+  <rect width="1200" height="300" rx="12" fill="url(#bgGradient)" />
+  <rect width="1200" height="300" rx="12" fill="url(#grid)" />
+
+  <!-- Animated flowing wave lines (background elements) -->
+  <path d="M 0 215 Q 300 185 600 215 T 1200 215"
+        fill="none" stroke="url(#flowGradient)" stroke-width="2" opacity="0.35">
+    <animate attributeName="d"
+             values="M 0 215 Q 300 185 600 215 T 1200 215;
+                     M 0 215 Q 300 245 600 215 T 1200 215;
+                     M 0 215 Q 300 185 600 215 T 1200 215"
              dur="8s" repeatCount="indefinite" />
   </path>
-  
-  <!-- Second flowing wave -->
-  <path d="M 0 240 Q 300 280 600 240 T 1200 240" 
+
+  <path d="M 0 255 Q 300 285 600 255 T 1200 255"
         fill="none" stroke="#a371f7" stroke-width="1.5" opacity="0.2">
-    <animate attributeName="d" 
-             values="M 0 240 Q 300 280 600 240 T 1200 240;
-                     M 0 240 Q 300 220 600 240 T 1200 240;
-                     M 0 240 Q 300 280 600 240 T 1200 240"
+    <animate attributeName="d"
+             values="M 0 255 Q 300 285 600 255 T 1200 255;
+                     M 0 255 Q 300 230 600 255 T 1200 255;
+                     M 0 255 Q 300 285 600 255 T 1200 255"
              dur="10s" repeatCount="indefinite" />
   </path>
-  
-  <!-- Animated particles floating up -->
+
+  <!-- Animated floating particles -->
   <g id="particles">
-    <circle cx="150" cy="280" r="3" fill="url(#particleGradient)" opacity="0.6">
-      <animate attributeName="cy" values="280;100;280" dur="12s" repeatCount="indefinite" />
+    <circle cx="120" cy="280" r="3" fill="url(#particleGradient)" opacity="0.6">
+      <animate attributeName="cy" values="280;40;280" dur="12s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="0;0.6;0" dur="12s" repeatCount="indefinite" />
     </circle>
-    <circle cx="300" cy="290" r="2" fill="url(#particleGradient)" opacity="0.5">
-      <animate attributeName="cy" values="290;80;290" dur="15s" repeatCount="indefinite" />
+    <circle cx="280" cy="290" r="2" fill="url(#particleGradient)" opacity="0.5">
+      <animate attributeName="cy" values="290;30;290" dur="15s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="0;0.5;0" dur="15s" repeatCount="indefinite" />
     </circle>
-    <circle cx="450" cy="270" r="2.5" fill="url(#particleGradient)" opacity="0.55">
-      <animate attributeName="cy" values="270;120;270" dur="10s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="0;0.55;0" dur="10s" repeatCount="indefinite" />
+    <circle cx="480" cy="275" r="2.5" fill="url(#particleGradient)" opacity="0.5">
+      <animate attributeName="cy" values="275;50;275" dur="10s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.5;0" dur="10s" repeatCount="indefinite" />
     </circle>
-    <circle cx="650" cy="285" r="2" fill="url(#particleGradient)" opacity="0.5">
-      <animate attributeName="cy" values="285;90;285" dur="14s" repeatCount="indefinite" />
+    <circle cx="720" cy="285" r="2" fill="url(#particleGradient)" opacity="0.5">
+      <animate attributeName="cy" values="285;45;285" dur="14s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="0;0.5;0" dur="14s" repeatCount="indefinite" />
     </circle>
-    <circle cx="850" cy="275" r="3" fill="url(#particleGradient)" opacity="0.6">
-      <animate attributeName="cy" values="275;110;275" dur="11s" repeatCount="indefinite" />
+    <circle cx="920" cy="275" r="3" fill="url(#particleGradient)" opacity="0.6">
+      <animate attributeName="cy" values="275;35;275" dur="11s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="0;0.6;0" dur="11s" repeatCount="indefinite" />
     </circle>
-    <circle cx="1000" cy="290" r="2" fill="url(#particleGradient)" opacity="0.5">
-      <animate attributeName="cy" values="290;85;290" dur="13s" repeatCount="indefinite" />
+    <circle cx="1080" cy="290" r="2" fill="url(#particleGradient)" opacity="0.5">
+      <animate attributeName="cy" values="290;40;290" dur="13s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="0;0.5;0" dur="13s" repeatCount="indefinite" />
     </circle>
   </g>
-  
-  <!-- Connecting nodes animation (supply chain flow) -->
-  <g id="nodes">
-    <!-- Node 1 -->
-    <circle cx="200" cy="150" r="8" fill="#58a6ff" opacity="0.8" filter="url(#glow)">
-      <animate attributeName="r" values="8;12;8" dur="3s" repeatCount="indefinite" />
+
+  <!-- Supply chain flow (bottom band, clear of title & badges) -->
+  <g id="supply-chain-flow">
+    <!-- Connecting lines between nodes (animated dash) -->
+    <line x1="208" y1="238" x2="392" y2="238" stroke="#58a6ff" stroke-width="1.8" opacity="0.5" stroke-dasharray="8,5">
+      <animate attributeName="stroke-dashoffset" values="26;0" dur="1.8s" repeatCount="indefinite" />
+    </line>
+    <line x1="408" y1="238" x2="590" y2="238" stroke="#a371f7" stroke-width="1.8" opacity="0.5" stroke-dasharray="8,5">
+      <animate attributeName="stroke-dashoffset" values="26;0" dur="1.8s" repeatCount="indefinite" />
+    </line>
+    <line x1="610" y1="238" x2="792" y2="238" stroke="#f78166" stroke-width="1.8" opacity="0.5" stroke-dasharray="8,5">
+      <animate attributeName="stroke-dashoffset" values="26;0" dur="1.8s" repeatCount="indefinite" />
+    </line>
+    <line x1="808" y1="238" x2="992" y2="238" stroke="#3fb950" stroke-width="1.8" opacity="0.5" stroke-dasharray="8,5">
+      <animate attributeName="stroke-dashoffset" values="26;0" dur="1.8s" repeatCount="indefinite" />
+    </line>
+
+    <!-- Node 1: Intake -->
+    <circle cx="200" cy="238" r="7" fill="#58a6ff" opacity="0.85" filter="url(#glow)">
+      <animate attributeName="r" values="7;10;7" dur="3s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="0.8;1;0.8" dur="3s" repeatCount="indefinite" />
     </circle>
-    <!-- Node 2 -->
-    <circle cx="400" cy="120" r="6" fill="#a371f7" opacity="0.8" filter="url(#glow)">
-      <animate attributeName="r" values="6;10;6" dur="3.5s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="0.8;1;0.8" dur="3.5s" repeatCount="indefinite" />
+    <!-- Node 2: Source -->
+    <circle cx="400" cy="238" r="7" fill="#a371f7" opacity="0.85" filter="url(#glow)">
+      <animate attributeName="r" values="7;10;7" dur="3s" begin="0.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="3s" begin="0.5s" repeatCount="indefinite" />
     </circle>
-    <!-- Node 3 -->
-    <circle cx="600" cy="150" r="10" fill="#f78166" opacity="0.9" filter="url(#glow)">
-      <animate attributeName="r" values="10;14;10" dur="2.5s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="0.9;1;0.9" dur="2.5s" repeatCount="indefinite" />
+    <!-- Node 3: Contract -->
+    <circle cx="600" cy="238" r="8" fill="#f78166" opacity="0.9" filter="url(#glow)">
+      <animate attributeName="r" values="8;11;8" dur="3s" begin="1s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.85;1;0.85" dur="3s" begin="1s" repeatCount="indefinite" />
     </circle>
-    <!-- Node 4 -->
-    <circle cx="800" cy="120" r="6" fill="#3fb950" opacity="0.8" filter="url(#glow)">
-      <animate attributeName="r" values="6;10;6" dur="3.5s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="0.8;1;0.8" dur="3.5s" repeatCount="indefinite" />
+    <!-- Node 4: Procure -->
+    <circle cx="800" cy="238" r="7" fill="#3fb950" opacity="0.85" filter="url(#glow)">
+      <animate attributeName="r" values="7;10;7" dur="3s" begin="1.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="3s" begin="1.5s" repeatCount="indefinite" />
     </circle>
-    <!-- Node 5 -->
-    <circle cx="1000" cy="150" r="8" fill="#d29922" opacity="0.8" filter="url(#glow)">
-      <animate attributeName="r" values="8;12;8" dur="3s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="0.8;1;0.8" dur="3s" repeatCount="indefinite" />
+    <!-- Node 5: Analyze -->
+    <circle cx="1000" cy="238" r="7" fill="#d29922" opacity="0.85" filter="url(#glow)">
+      <animate attributeName="r" values="7;10;7" dur="3s" begin="2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="3s" begin="2s" repeatCount="indefinite" />
     </circle>
+
+    <!-- Node Labels -->
+    <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#8b949e" text-anchor="middle">
+      <text x="200" y="270">Intake</text>
+      <text x="400" y="270">Source</text>
+      <text x="600" y="270">Contract</text>
+      <text x="800" y="270">Procure</text>
+      <text x="1000" y="270">Analyze</text>
+    </g>
   </g>
-  
-  <!-- Connecting lines between nodes (animated dash) -->
-  <path d="M 208 150 Q 304 135 392 120" fill="none" stroke="#58a6ff" stroke-width="1.5" opacity="0.4" stroke-dasharray="10,5">
-    <animate attributeName="stroke-dashoffset" values="0;30;0" dur="2s" repeatCount="indefinite" />
-  </path>
-  <path d="M 408 120 Q 504 135 590 150" fill="none" stroke="#a371f7" stroke-width="1.5" opacity="0.4" stroke-dasharray="10,5">
-    <animate attributeName="stroke-dashoffset" values="0;30;0" dur="2s" repeatCount="indefinite" />
-  </path>
-  <path d="M 610 150 Q 704 135 792 120" fill="none" stroke="#f78166" stroke-width="1.5" opacity="0.4" stroke-dasharray="10,5">
-    <animate attributeName="stroke-dashoffset" values="0;30;0" dur="2s" repeatCount="indefinite" />
-  </path>
-  <path d="M 808 120 Q 904 135 992 150" fill="none" stroke="#3fb950" stroke-width="1.5" opacity="0.4" stroke-dasharray="10,5">
-    <animate attributeName="stroke-dashoffset" values="0;30;0" dur="2s" repeatCount="indefinite" />
-  </path>
-  
-  <!-- Title - Always in foreground -->
-  <text x="600" y="85" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" 
-        font-size="42" font-weight="800" fill="url(#titleGradient)" filter="url(#glow)">
-    Awesome Strategic Sourcing & Procurement
-  </text>
-  
-  <!-- Subtitle - Always in foreground -->
-  <text x="600" y="130" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" 
-        font-size="18" font-weight="400" fill="url(#subtitleGradient)">
-    Curated SaaS Platforms & Open-Source Tools for Source-to-Pay • RFx & e-Auctions • SRM • Intake-to-Procure • Spend Analytics • CLM
-  </text>
-  
-  <!-- Badge row - Always in foreground -->
-  <g transform="translate(200, 160)">
-    <!-- Stars badge -->
-    <rect x="0" y="0" rx="4" width="140" height="28" fill="#1f6feb" opacity="0.9"/>
-    <text x="70" y="19" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="white">★ Star this repo</text>
-    
-    <!-- SaaS badge -->
-    <rect x="155" y="0" rx="4" width="130" height="28" fill="#a371f7" opacity="0.9"/>
-    <text x="220" y="19" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="white">10+ SaaS Platforms</text>
-    
-    <!-- Open Source badge -->
-    <rect x="300" y="0" rx="4" width="170" height="28" fill="#3fb950" opacity="0.9"/>
-    <text x="385" y="19" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="white">25+ Open Source Projects</text>
-    
-    <!-- Updated badge -->
-    <rect x="485" y="0" rx="4" width="140" height="28" fill="#d29922" opacity="0.9"/>
-    <text x="555" y="19" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="white">Updated Dec 2026</text>
-  </g>
-  
-  <!-- Bottom accent line -->
-  <line x1="200" y1="220" x2="1000" y2="220" stroke="url(#titleGradient)" stroke-width="2" opacity="0.5">
-    <animate attributeName="opacity" values="0.3;0.7;0.3" dur="4s" repeatCount="indefinite" />
+
+  <!-- Subtle accent divider -->
+  <line x1="180" y1="204" x2="1020" y2="204" stroke="url(#titleGradient)" stroke-width="1.5" opacity="0.45">
+    <animate attributeName="opacity" values="0.25;0.65;0.25" dur="4s" repeatCount="indefinite" />
   </line>
-  
-  <!-- Small labels for nodes (always visible) -->
-  <g font-family="'Segoe UI', sans-serif" font-size="10" fill="#8b949e" text-anchor="middle">
-    <text x="200" y="170">Intake</text>
-    <text x="400" y="100">Source</text>
-    <text x="600" y="170">Contract</text>
-    <text x="800" y="100">Procure</text>
-    <text x="1000" y="170">Analyze</text>
+
+  <!-- Foreground content: Title, Subtitle, and Pills -->
+  <g id="foreground">
+    <!-- Title -->
+    <text x="600" y="76" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif"
+          font-size="40" font-weight="800" fill="url(#titleGradient)" filter="url(#glow)">
+      Awesome Strategic Sourcing &amp; Procurement
+    </text>
+
+    <!-- Subtitle -->
+    <text x="600" y="116" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif"
+          font-size="16" font-weight="500" fill="url(#subtitleGradient)">
+      Curated SaaS Platforms &amp; Open-Source Tools for Source-to-Pay • RFx &amp; e-Auctions • SRM • Intake • Spend Analytics • CLM
+    </text>
+
+    <!-- Centered Badge Row (total width = 663px -> start x = 268.5) -->
+    <g transform="translate(268, 146)">
+      <rect x="0" y="0" rx="6" width="140" height="30" fill="#1f6feb" opacity="0.92" />
+      <text x="70" y="20" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#ffffff">★ Star this repo</text>
+
+      <rect x="156" y="0" rx="6" width="150" height="30" fill="#8957e5" opacity="0.92" />
+      <text x="231" y="20" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#ffffff">10+ SaaS Platforms</text>
+
+      <rect x="322" y="0" rx="6" width="185" height="30" fill="#238636" opacity="0.92" />
+      <text x="414.5" y="20" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#ffffff">24+ Open Source Projects</text>
+
+      <rect x="523" y="0" rx="6" width="140" height="30" fill="#9e6a03" opacity="0.92" />
+      <text x="593" y="20" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#ffffff">Updated Dec 2026</text>
+    </g>
   </g>
 </svg>
