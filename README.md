@@ -48,9 +48,9 @@ The **Strategic Sourcing & Procurement (Source-to-Pay)** market is estimated at 
 
 ---
 
-## 🔓 Open-Source GitHub Projects — Ranked by Stars ⭐
+## 🔓 Open-Source GitHub Projects — Ranked by GitHub_Stars ⭐
 
-| Stars | Project | Description | Link |
+| GitHub_Stars | Project | Description | Link |
 |-------|---------|-------------|------|
 | [![n8n stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers) | **n8n** | Fair-code workflow automation for purchase intake routing, RFQ emails, ERP PO creation, renewal reminders | [github.com/n8n-io/n8n](https://github.com/n8n-io/n8n) |
 | [![Apache Superset stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers) | **Apache Superset** | Enterprise BI for Spend Analytics dashboards: category spend, maverick buying, supplier concentration | [github.com/apache/superset](https://github.com/apache/superset) |
@@ -81,7 +81,7 @@ The **Strategic Sourcing & Procurement (Source-to-Pay)** market is estimated at 
 
 ### 🛠️ Additional Strong Open-Source Options
 
-| Project | Use Case | Stars |
+| Project | Use Case | GitHub_Stars |
 |---------|----------|-------|
 | **[CISO Assistant](https://github.com/ciso-assistant/ciso-assistant)** | Third-party vendor risk assessments, compliance reviews, supplier security governance | 1.2k+ |
 | **[Grist](https://github.com/gristlabs/grist-core)** | Weighted RFP bid-scoring matrices & TCO comparisons (relational spreadsheet) | 12k+ |
@@ -110,7 +110,7 @@ Combine these building blocks for a complete **open-source Strategic Sourcing & 
 
 1. **Fork** the repo
 2. **Add/edit entries** in `README.md` (follow existing table format)
-3. **Include**: name, link, 1–2 sentence description, SaaS vs open-source, pricing/tier info (for SaaS), star count (for OSS)
+3. **Include**: name, link, 1–2 sentence description, SaaS vs open-source, pricing/tier info (for SaaS), Stars_Count (for OSS)
 4. **Submit PR** with a short explanation
 
 ⭐ **Star the repo** if you find it useful!
@@ -121,7 +121,7 @@ Combine these building blocks for a complete **open-source Strategic Sourcing & 
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Pricing, trial terms, and company metrics are **estimates based on public sources (2024-2025)** and may have changed. Always verify with vendors.
-- Open-source star counts are **live from GitHub** and update automatically via badges.
+- Open-source Stars_Counts are **live from GitHub** and update automatically via badges.
 
 ---
 
